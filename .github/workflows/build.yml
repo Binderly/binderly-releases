@@ -207,5 +207,5 @@ jobs:
             echo "SIGN_DISPATCH_TOKEN non configurato: avvia «Firma e pubblica» a mano per $TAG."
             exit 0
           fi
-          gh workflow run firma.yml --repo "$CODE_REPO" -f tag="$TAG"
+          gh workflow run firma.yml --repo "$CODE_REPO" --ref main -f tag="$TAG"
           echo "Avviato «Firma e pubblica» per $TAG su $CODE_REPO."
