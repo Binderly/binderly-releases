@@ -11,6 +11,8 @@ A free desktop app to catalog, organize and value your **Magic: The Gathering**,
 [Website](https://binderlyapp.com) ·
 [Privacy policy](privacy.md)
 
+**English** · [Italiano](README.it.md)
+
 </div>
 
 ---
