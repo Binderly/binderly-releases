@@ -71,10 +71,10 @@ The account is optional. It lets you sign in without a password using an emailed
 | **Cloud backups** (the last 3, up to 16 MiB each) | Restore your data | No. We see size, date and device |
 | **Copy before a start-over**: the encrypted blocks, cloud backups and wrapped keys as they were before "Reset the group" or "Start over", and the wrapped keys replaced in the meantime | Put your previous data back if you ask, for example if someone used access to your email to start over | No: it is the same encrypted data as before |
 | **Public links**: encrypted block of the shared list, type, size, date, optional expiry, **number of views** | Publish the list you chose to share | Content no (the key never reaches the server); technical data yes |
-| **Subscription and entitlements**: subscription end date, entitlements assigned to the account (e.g. a special theme), who assigned them | Know which features you are entitled to | Yes |
+| **Plan and entitlements**: plan end date, entitlements assigned to the account (e.g. a special theme), who assigned them | Know which features you are entitled to | Yes |
 | **Pairing appointments** between two of your computers | Connect a new computer securely | No: the answer is encrypted; lasts 10 minutes |
 | **Anti-abuse counters** with a fingerprint of IP and email | Limit attempts and mass sending | No: fingerprints, at most one day |
-| **Administrator action log** (e.g. subscription granted, device removed, account viewed or deleted) | Account for what we do on accounts | Yes: account identifier, action, date, optional note. It does not keep the email of a deleted account |
+| **Administrator action log** (e.g. plan granted, device removed, account viewed or deleted) | Account for what we do on accounts | Yes: account identifier, action, date, optional note. It does not keep the email of a deleted account |
 
 **What we cannot do.** We cannot read your collection, lists, notes, prices or binders, and **we cannot recover them** if you lose all your connected computers **and** your recovery key. Someone who controls your mailbox can sign in to your *account* (and, for example, see preferences and devices or delete the account), but cannot read your collection without the recovery key or an already connected computer.
 
