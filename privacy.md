@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # Binderly Privacy Policy
 
-**Last updated: December 1, 2026**
+**Last updated: December 2, 2026**
 
 This policy explains which personal data Binderly processes, why, for how long, who receives it and what your rights are. It is provided under Articles 13 and 14 of Regulation (EU) 2016/679 (the "GDPR").
 
@@ -22,7 +22,7 @@ This policy explains which personal data Binderly processes, why, for how long, 
 
 The controller is **Mattia Tomaselli**, an individual (not a company), Via Buratella 10C, 16133 Genova, Italy, trading under the name TomasDEV.
 
-- Privacy and rights: **privacy@tomaselli.dev**
+- Privacy and rights: **privacy@binderlyapp.com**
 - Support: **support@binderlyapp.com**
 - Reports of illegal content in public links: **support@binderlyapp.com**
 
@@ -118,7 +118,7 @@ We do not sell or rent your data and do not use it for advertising. We share it 
 
 ## 8. Transfers outside the European Union
 
-Cloudflare and Resend are based in the United States. Transfers to the United States rely on the **EU–U.S. Data Privacy Framework** (European Commission adequacy decision of 10 July 2023), under which Cloudflare and Resend are certified, and, for Cloudflare, also on the European Commission's **standard contractual clauses** included in its data processing agreement. You can ask us for a copy of the safeguards at privacy@tomaselli.dev.
+Cloudflare and Resend are based in the United States. Transfers to the United States rely on the **EU–U.S. Data Privacy Framework** (European Commission adequacy decision of 10 July 2023), under which Cloudflare and Resend are certified, and, for Cloudflare, also on the European Commission's **standard contractual clauses** included in its data processing agreement. You can ask us for a copy of the safeguards at privacy@binderlyapp.com.
 
 ## 9. How long we keep data
 
@@ -156,7 +156,7 @@ Many things you can do **directly in the app** (Settings → Binderly Cloud):
 | **Delete the account and all server data** | "Delete the account" (data on your computers stays) |
 | Get your collection in a portable format | CSV/JSON export in the app (it is already on your computer, readable by you) |
 
-For anything else, write to **privacy@tomaselli.dev** from your account's email address. We reply within **one month** (extendable by two months for complex requests, with notice). We will ask you to confirm the request from the account email: that is how we identify you. Remember that **we cannot give you your collection in readable form**: it is encrypted and we don't have the key, but you already have it on your computers.
+For anything else, write to **privacy@binderlyapp.com** from your account's email address. We reply within **one month** (extendable by two months for complex requests, with notice). We will ask you to confirm the request from the account email: that is how we identify you. Remember that **we cannot give you your collection in readable form**: it is encrypted and we don't have the key, but you already have it on your computers.
 
 **Complaints.** You can lodge a complaint with the Italian *Garante per la protezione dei dati personali* (www.garanteprivacy.it) or with the supervisory authority of the EU country where you live or work.
 
