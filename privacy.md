@@ -69,6 +69,7 @@ The account is optional. It lets you sign in without a password using an emailed
 | **Wrapped data key** (encrypted with your 12-word recovery key and, if set, a passphrase) | Connect a new computer | No: we cannot open it |
 | **Encrypted blocks** of collection, lists, binders, decks, saved searches and valuation settings | Sync between your computers | No. We see only size, date, originating device and identifier |
 | **Cloud backups** (the last 3, up to 16 MiB each) | Restore your data | No. We see size, date and device |
+| **Copy before a start-over**: the encrypted blocks, cloud backups and wrapped keys as they were before "Reset the group" or "Start over", and the wrapped keys replaced in the meantime | Put your previous data back if you ask, for example if someone used access to your email to start over | No: it is the same encrypted data as before |
 | **Public links**: encrypted block of the shared list, type, size, date, optional expiry, **number of views** | Publish the list you chose to share | Content no (the key never reaches the server); technical data yes |
 | **Subscription and entitlements**: subscription end date, entitlements assigned to the account (e.g. a special theme), who assigned them | Know which features you are entitled to | Yes |
 | **Pairing appointments** between two of your computers | Connect a new computer securely | No: the answer is encrypted; lasts 10 minutes |
@@ -79,7 +80,7 @@ The account is optional. It lets you sign in without a password using an emailed
 
 ### 3.2 Emails we send
 
-Service emails only: the sign-in code; a notice when a new device signs in to your account; the code to confirm a new email address and a notice to the old address when it changes; a notice before an account unused for almost two years is deleted automatically (section 9). They are sent from `no-reply@binderlyapp.com`, replies go to `support@binderlyapp.com`. **No tracking pixels, no rewritten links.** No newsletters or advertising.
+Service emails only: the sign-in code; a notice when a new device signs in to your account; a notice when your Binderly Cloud group is started over or restored; the code to confirm a new email address and a notice to the old address when it changes; a notice before an account unused for almost two years is deleted automatically (section 9). They are sent from `no-reply@binderlyapp.com`, replies go to `support@binderlyapp.com`. **No tracking pixels, no rewritten links.** No newsletters or advertising.
 
 ### 3.3 Legal bases
 
@@ -87,6 +88,7 @@ Service emails only: the sign-in code; a notice when a new device signs in to yo
 | --- | --- |
 | Account, sign-in, devices, preferences, sync, cloud backups, public links, service emails | Performance of the contract you accept when creating the account (point b) |
 | Anti-abuse counters, proof of work, new-device notices, technical logs, admin log | Legitimate interest in protecting the service and its users and in accounting for our actions (point f) |
+| Copy before a start-over and its notice | Legitimate interest in protecting your data from a reset you did not want (point f) |
 | Support | Contract or pre-contractual steps (point b) and legitimate interest in replying (point f) |
 | Handling reports of illegal content | Legal obligation (point c: Regulation (EU) 2022/2065, Art. 16) and legitimate interest (point f) |
 
@@ -100,7 +102,7 @@ With a public link (list, duplicates or collection) **anyone who has the link ca
 
 ## 5. Cloud backup
 
-The backup is compressed and encrypted on your computer with your data key. We keep the last 3: when a new one arrives, the oldest is deleted. You can list, download and delete them in the app. "Reset the group" deletes them all, because the key changes.
+The backup is compressed and encrypted on your computer with your data key. We keep the last 3: when a new one arrives, the oldest is deleted. You can list, download and delete them in the app. "Reset the group" and "Start over" remove them from your group, because the key changes; we keep a copy of the previous state for 30 days (section 9), so that support can put it back if you ask.
 
 ## 6. Payments
 
@@ -129,6 +131,7 @@ Cloudflare and Resend are based in the United States. Transfers to the United St
 | Device session | Expires 90 days after last use (renewed by use). An expired device is deleted 90 days after expiry (so at most about 180 days after last use); immediately if you delete the account |
 | Encrypted sync blocks | Until you delete the account or reset the group |
 | Cloud backups | The last 3; until you delete them or the account |
+| Copy of the group before a start-over or reset, and wrapped keys replaced | 30 days, then deleted by the nightly cleanup; immediately if you delete the account |
 | Public links | Until revoked, until the expiry you chose (one hour to one year) or account deletion; expired links are deleted nightly |
 | Pairing appointments | Valid 10 minutes; deleted on pickup or by the nightly cleanup |
 | Anti-abuse counters (IP and email fingerprints) | At most one day |
