@@ -74,13 +74,15 @@ The account is optional. It lets you sign in without a password using an emailed
 | **Plan and entitlements**: plan end date, entitlements assigned to the account (e.g. a special theme), who assigned them | Know which features you are entitled to | Yes |
 | **Pairing appointments** between two of your computers | Connect a new computer securely | No: the answer is encrypted; lasts 10 minutes |
 | **Anti-abuse counters** with a fingerprint of IP and email | Limit attempts and mass sending | No: fingerprints, at most one day |
-| **Administrator action log** (e.g. plan granted, device removed, account viewed or deleted) | Account for what we do on accounts | Yes: account identifier, action, date, optional note. It does not keep the email of a deleted account |
+| **Support requests** (from the app, the contact form on our website or by email): your email address, the name and subject if you give them, the topic, the messages exchanged, our replies and internal notes, and — only if you send them — technical details such as app version and system. Requests sent from the app while signed in, or from your account's email address, are linked to your account | Answer you and keep track of the conversation | Yes |
+| **Account suspension**: date and internal reason, if we suspend an account for a breach of the terms (for example abusive public links). A suspended account cannot sync and its public links do not open, but you can still sign in, download and delete your data and write to us | Protect the service and other people | Yes |
+| **Administrator action log** (e.g. plan granted, device removed, account viewed, suspended or deleted, support reply sent) | Account for what we do on accounts | Yes: account identifier, action, date, optional note. It does not keep the email of a deleted account |
 
 **What we cannot do.** We cannot read your collection, lists, notes, prices or binders, and **we cannot recover them** if you lose all your connected computers **and** your recovery key. Someone who controls your mailbox can sign in to your *account* (and, for example, see preferences and devices or delete the account), but cannot read your collection without the recovery key or an already connected computer.
 
 ### 3.2 Emails we send
 
-Service emails only: the sign-in code; a notice when a new device signs in to your account; a notice when your Binderly Cloud group is started over or restored; the code to confirm a new email address and a notice to the old address when it changes; a notice before an account unused for almost two years is deleted automatically (section 9). They are sent from `no-reply@binderlyapp.com`, replies go to `support@binderlyapp.com`. **No tracking pixels, no rewritten links.** No newsletters or advertising.
+Service emails only: the sign-in code; a notice when a new device signs in to your account; a notice when your Binderly Cloud group is started over or restored; the code to confirm a new email address and a notice to the old address when it changes; a notice before an account unused for almost two years is deleted automatically (section 9). They are sent from `no-reply@binderlyapp.com`, replies go to `support@binderlyapp.com`. When you write to us we may also send a confirmation that your request arrived and, of course, our replies: these come from `support@binderlyapp.com` and carry the request code in the subject, so your answers end up in the same conversation. **No tracking pixels, no rewritten links.** No newsletters or advertising.
 
 ### 3.3 Legal bases
 
@@ -115,6 +117,7 @@ We do not sell or rent your data and do not use it for advertising. We share it 
 | Recipient | Role | What it receives | Where |
 | --- | --- | --- | --- |
 | **Cloudflare, Inc.** | Processor: server (Workers), database (D1, Western Europe), DNS, admin page protection (Access), logs | Everything on the server (mostly encrypted) and IPs in logs | US-based company; the code runs on Cloudflare's global network, so a request may be served outside the EU |
+| **Zoho Corporation B.V.** | Processor: the mailbox of our addresses (support@, privacy@, security@) | The emails you send to those addresses and our replies | EU data centre |
 | **Resend** | Processor: email delivery | Your email address and the message text (e.g. the code) | US-based company; it may process data outside the EU |
 | **Authorities** | Independent controllers | Only what the law obliges us to provide | — |
 
@@ -139,7 +142,8 @@ Cloudflare and Resend are based in the United States. Transfers to the United St
 | Cloudflare technical logs (IP, requests, errors) | A few days, as set by Cloudflare for the plan in use |
 | Resend delivery logs | A few days, as set by Resend for the plan in use |
 | Database restore history (Cloudflare D1) | Up to 30 days (7 days on the free plan): deleted data may remain in this history until then, accessible only to us and used only to restore the service after a failure |
-| Support emails | 24 months after the request is closed |
+| Support requests (messages, replies, notes) and support emails | 24 months after the request is closed. A request waiting for your answer is closed automatically after 30 days. If you delete your account, your requests are no longer linked to it but are kept for the same period |
+| Account suspension (date and reason) | Until the suspension is lifted or the account is deleted; the action stays in the administrator log (24 months) |
 | Reports of illegal content | 12 months after closure, unless requested by authorities or needed for legal defence |
 
 ## 10. Your rights
