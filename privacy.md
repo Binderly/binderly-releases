@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # Binderly Privacy Policy
 
-**Last updated: December 2, 2026**
+**Last updated: December 4, 2026**
 
 This policy explains which personal data Binderly processes, why, for how long, who receives it and what your rights are. It is provided under Articles 13 and 14 of Regulation (EU) 2016/679 (the "GDPR").
 
@@ -51,6 +51,7 @@ To work, the app contacts these services **directly from your computer**. Each r
 | TCGdex (`api.tcgdex.net`, `assets.tcgdex.net`) and Scrydex (`images.scrydex.com`) | Pokémon cards, prices and images | Same; a Pokémon card's price is requested when you open its details, so TCGdex can tell which cards you look at |
 | Lorcast (`api.lorcast.com`, `cards.lorcast.io`), LorcanaJSON (`lorcanajson.org`), Ravensburger (`api.lorcana.ravensburger.com`) | Disney Lorcana cards and images | Same |
 | GitHub (`github.com`) | Latest version information and installers | Only in the version downloaded from our website: update check (at most once a day) and download. The Microsoft Store version updates only through the Store |
+| European Central Bank (`www.ecb.europa.eu`) | The official euro/dollar reference rate (a small public file, the same for everyone) | At most every 6 hours while the app is open, to convert prices paid and values entered by hand when you have not entered your own rate |
 
 On Windows the interface uses the Microsoft Edge WebView2 component; on macOS and Linux the system web view. Their maker's privacy statement applies to them.
 
